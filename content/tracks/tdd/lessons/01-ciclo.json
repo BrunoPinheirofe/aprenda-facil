@@ -1,0 +1,7 @@
+{
+  "slug": "ciclo-red-green-refactor",
+  "title": "O ciclo Red → Green → Refactor",
+  "summary": "Como usar feedback curto para projetar interfaces simples antes de implementar.",
+  "durationMinutes": 10,
+  "order": 1
+}

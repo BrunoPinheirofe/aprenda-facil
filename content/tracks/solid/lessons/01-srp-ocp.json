@@ -1,0 +1,7 @@
+{
+  "slug": "srp-e-ocp-na-pratica",
+  "title": "SRP e OCP sem over-engineering",
+  "summary": "Quando separar responsabilidades e como estender comportamento sem editar condicionais gigantes.",
+  "durationMinutes": 12,
+  "order": 1
+}

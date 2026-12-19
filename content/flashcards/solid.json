@@ -1,0 +1,30 @@
+[
+  {
+    "externalId": "solid-01",
+    "trackId": "solid",
+    "front": "No SRP, o que realmente significa 'um único motivo para mudar'?",
+    "back": "Que um módulo deve atender a um único ator/eixo de mudança de negócio, evitando que alterações em regras não relacionadas quebrem o mesmo arquivo.",
+    "tags": ["solid", "srp"]
+  },
+  {
+    "externalId": "solid-02",
+    "trackId": "solid",
+    "front": "Qual é o cheiro de código mais comum de violação do OCP?",
+    "back": "Funções com cadeias crescentes de if/else ou switch que precisam ser editadas toda vez que uma nova variação (ex.: novo tipo de desconto ou frete) surge.",
+    "tags": ["solid", "ocp"]
+  },
+  {
+    "externalId": "solid-03",
+    "trackId": "solid",
+    "front": "O que exige o Princípio da Substituição de Liskov (LSP)?",
+    "back": "Subtipos devem poder substituir seus tipos base sem quebrar expectativas/contratos do código cliente (sem lançar exceções inesperadas ou enfraquecer pós-condições).",
+    "tags": ["solid", "lsp"]
+  },
+  {
+    "externalId": "solid-04",
+    "trackId": "solid",
+    "front": "Como o DIP (Dependency Inversion Principle) ajuda nos testes e na arquitetura?",
+    "back": "Ao depender de abstrações (interfaces/contratos) em vez de implementações concretas, o domínio fica isolado de detalhes de infraestrutura e fácil de testar com dublês.",
+    "tags": ["solid", "dip"]
+  }
+]

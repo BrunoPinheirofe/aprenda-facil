@@ -1,0 +1,22 @@
+{
+  "id": "fizz-buzz-tdd",
+  "trackId": "tdd",
+  "title": "FizzBuzz guiado por TDD",
+  "difficulty": "Iniciante",
+  "summary": "Pratique o ciclo Red → Green → Refactor implementando a regra FizzBuzz com funções pequenas e claras.",
+  "instructions": {
+    "red": "Escreva ao menos mais um teste em tests/fizz-buzz.test.ts (ex.: múltiplos de 3, 5 ou 15) e execute o Vitest para confirmar a falha por asserção.",
+    "green": "Implemente o mínimo necessário em src/fizz-buzz.ts para fazer todos os testes passarem.",
+    "refactor": "Refatore mantendo todos os testes verdes e mantendo a função principal curta e legível (sem funções longas)."
+  },
+  "staticRules": [
+    {
+      "id": "max-lines",
+      "label": "Funções concisas (máx. 20 linhas)",
+      "kind": "max-function-lines",
+      "targetFile": "src/fizz-buzz.ts",
+      "value": 20,
+      "message": "Quebre a lógica em funções menores para aumentar a legibilidade."
+    }
+  ]
+}

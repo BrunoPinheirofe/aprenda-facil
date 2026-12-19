@@ -1,0 +1,19 @@
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# local database & temp runner artifacts
+/data/*.db
+/data/*.db-wal
+/data/*.db-shm
+/.tmp-katas/
+
+# misc
+.DS_Store
+*.pem
+.env*
+!.env.example
+next-env.d.ts

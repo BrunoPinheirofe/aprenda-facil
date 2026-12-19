@@ -1,0 +1,30 @@
+{
+  "id": "discount-calculator-ocp",
+  "trackId": "solid",
+  "title": "Calculadora de Descontos (OCP)",
+  "difficulty": "Intermediário",
+  "summary": "Substitua um switch/if rígido por uma abstração extensível (Strategy Pattern) sem quebrar os testes existentes.",
+  "instructions": {
+    "red": "Adicione um teste em tests/discount.test.ts para um novo cenário ou regra e rode o Vitest para ver a falha inicial.",
+    "green": "Garanta que todos os testes de desconto passem em src/discount.ts (incluindo o novo tipo 'partner' com 15% de desconto).",
+    "refactor": "Elimine o uso de switch/case em src/discount.ts usando uma interface/type de estratégia e um mapa/registro extensível."
+  },
+  "staticRules": [
+    {
+      "id": "no-switch",
+      "label": "Sem switch rígido em src/discount.ts",
+      "kind": "no-regex-in-file",
+      "targetFile": "src/discount.ts",
+      "pattern": "\\bswitch\\s*\\(",
+      "message": "Evite switch para tipos de desconto; prefira um mapa de estratégias ou polimorfismo (OCP)."
+    },
+    {
+      "id": "has-abstraction",
+      "label": "Definir interface/type de estratégia",
+      "kind": "min-classes-or-interfaces",
+      "targetFile": "src/discount.ts",
+      "value": 1,
+      "message": "Defina ao menos uma interface, classe ou type para representar a estratégia de desconto."
+    }
+  ]
+}

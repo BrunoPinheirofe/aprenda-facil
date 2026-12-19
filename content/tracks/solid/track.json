@@ -1,0 +1,7 @@
+{
+  "id": "solid",
+  "title": "SOLID na Prática",
+  "description": "Identifique acoplamento, rigidez e fragilidade em código TypeScript real e refatore com SRP, OCP, LSP, ISP e DIP.",
+  "order": 2,
+  "status": "active"
+}

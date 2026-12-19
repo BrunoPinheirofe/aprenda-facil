@@ -1,0 +1,7 @@
+{
+  "id": "tdd",
+  "title": "TDD — Test-Driven Development",
+  "description": "Domine o ciclo Red → Green → Refactor, escrita de testes legíveis e design emergente guiado por feedback rápido.",
+  "order": 1,
+  "status": "active"
+}

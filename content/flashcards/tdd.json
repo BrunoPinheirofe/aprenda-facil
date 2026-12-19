@@ -1,0 +1,30 @@
+[
+  {
+    "externalId": "tdd-01",
+    "trackId": "tdd",
+    "front": "Por que na fase Red do TDD é importante ver o teste falhar antes de implementar?",
+    "back": "Para garantir que o teste realmente testa o comportamento desejado (e não passa por engano ou por um falso positivo) e que ele falha pelo motivo esperado.",
+    "tags": ["tdd", "red"]
+  },
+  {
+    "externalId": "tdd-02",
+    "trackId": "tdd",
+    "front": "O que significa o padrão AAA na escrita de testes?",
+    "back": "Arrange (preparar cenário), Act (executar ação), Assert (verificar resultado observável).",
+    "tags": ["tdd", "estrutura"]
+  },
+  {
+    "externalId": "tdd-03",
+    "trackId": "tdd",
+    "front": "Qual a diferença prática entre testar comportamento e testar implementação?",
+    "back": "Testar comportamento valida entradas, saídas e efeitos observáveis. Testar implementação acopla o teste a detalhes internos (métodos privados, ordem exata de chamadas), quebrando em refatorações válidas.",
+    "tags": ["tdd", "design"]
+  },
+  {
+    "externalId": "tdd-04",
+    "trackId": "tdd",
+    "front": "Quando um excesso de mocks em um teste unitário é um alerta de design?",
+    "back": "Quando indica que a unidade conhece ou depende de colaboradores demais — sinal típico de baixo encapsulamento ou violação de SRP/DIP.",
+    "tags": ["tdd", "mocks"]
+  }
+]
